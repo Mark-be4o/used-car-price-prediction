@@ -77,6 +77,10 @@ jupyter notebook
 - Do target encoding with out-of-fold statistics inside a `Pipeline`, and fit the model grouping on the training split only.
 - Try tree ensembles (random forest, gradient boosting) and compare with and without outlier removal.
 
+## License
+
+MIT, see [LICENSE](LICENSE).
+
 ## Author
 
 Mark Ayman · [GitHub](https://github.com/Mark-be4o)
